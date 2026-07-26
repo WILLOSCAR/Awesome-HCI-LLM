@@ -416,6 +416,7 @@ paper stats                               # Statistics
 <!-- TABLE_START: Agent -->
 | Source | Title (Link) | Authors | Tag | Subjects | Additional info | Date |
 |---|---|---|---|---|---|---|
+| arXiv(v2) 2026 | [ClawBench: Can AI Agents Complete Everyday Online Tasks?](http://arxiv.org/abs/2604.08523v2) | Yuxuan Zhang, et al. | LLM agent, web agent, benchmark, computer use | cs.CL, cs.AI | 153 tasks across 144 live websites; five-layer interaction traces | 2026.07 |
 | arXiv(v1) 2026 | ["Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems](http://arxiv.org/abs/2602.21127v1) | Xinfeng Li, et al. | LLM, agent | cs.HC, cs.AI, cs.CR, cs.SI |  | 2026.02 |
 | arXiv(v1) 2026 | [AgentDropoutV2: Optimizing Information Flow in Multi-Agent Systems via Test-Time Rectify-or-Reject Pruning](http://arxiv.org/abs/2602.23258v1) | Yutong Wang, et al. | LLM, agent | cs.AI, cs.CL |  | 2026.02 |
 | arXiv(v1) 2026 | [E3VA: Enhancing Emotional Expressiveness in Virtual Conversational Agents](http://arxiv.org/abs/2602.22362v1) | Abhishek Kulkarni, et al. | LLM, agent | cs.HC | 5 pages | 2026.02 |
